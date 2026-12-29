@@ -5,5 +5,14 @@ jobs:                                     #jobs are listed in it
   job01:
     runs-on: ubuntu-latest                #runner - runs each on a seperate machine in parallel
     steps:                                #step is a list(of work to do) that contain map
-      - name: "first step"                #name is optional but good to write for understanding
+      - name: "first job"                 #name is optional but good to write for understanding
         run: echo "Welcome to first wf"
+      - run: echo "second step"
+  job02:
+    runs-on: ubuntu-latest
+    steps"
+      - name: "Second Job"
+        run: echo "Welcome to second job's first wf"
+      - run: echo "Second"
+      - name: "Third Job"
+        run: echo "Good bye"
