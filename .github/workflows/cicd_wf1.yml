@@ -1,0 +1,9 @@
+name: cicd_wf_w                           #compulsory for yml file
+on:                                       #on is also imp for yml file
+  workflow_dispatch:
+jobs:                                     #jobs are listed in it
+  job01:
+    runs-on: ubuntu-latest                #runner - runs each on a seperate machine in parallel
+    steps:                                #step is a list(of work to do) that contain map
+      - name: "first step"                #name is optional but good to write for understanding
+        run: echo "Welcome to first wf"
