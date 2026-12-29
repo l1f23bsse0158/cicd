@@ -16,3 +16,11 @@ jobs:                                     #jobs are listed in it
       - run: echo "Second"
       - name: "Third Job"
         run: echo "Good bye"
+        run: |
+          git --version
+          node --version
+          npm --version
+          java --version
+          docker --version
+          python --version
+          psql --version
