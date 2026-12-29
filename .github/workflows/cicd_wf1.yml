@@ -16,7 +16,7 @@ jobs:                                     #jobs are listed in it
       - run: echo "Second"
       - name: "Third Job"
         run: echo "Good bye"
-        run: |
+      - run: |
           git --version
           node --version
           npm --version
