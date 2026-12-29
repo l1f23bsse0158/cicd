@@ -10,7 +10,7 @@ jobs:                                     #jobs are listed in it
       - run: echo "second step"
   job02:
     runs-on: ubuntu-latest
-    steps"
+    steps:
       - name: "Second Job"
         run: echo "Welcome to second job's first wf"
       - run: echo "Second"
